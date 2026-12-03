@@ -15,6 +15,20 @@ Este espaço reúne diferentes exercícios de programação, incluindo:
 
 O repositório será atualizado conforme novos conteúdos forem estudados e novos desafios forem resolvidos.
 
+## Conteúdos praticados
+
+- Variáveis e tipos de dados;
+- Operadores aritméticos, relacionais e lógicos;
+- Estruturas condicionais;
+- Estruturas de repetição (`for` e `while`);
+- Contadores e acumuladores;
+- Validação de entradas;
+- Tratamento de exceções;
+- Cálculo de médias, percentuais e descontos;
+- Identificação de maiores e menores valores;
+- Controle de ocorrências consecutivas;
+- Formatação de dados e resultados.
+
 ## Objetivo de aprendizado
 
 Utilizar a prática constante como forma de desenvolver o raciocínio lógico, aprimorar a capacidade de resolver problemas e construir uma base sólida para o desenvolvimento de software.
